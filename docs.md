@@ -9,11 +9,6 @@
 
 ### [Demo](https://qiuzongyuan.github.io/vue-pick-colors/use.html)
 
-<div style="display: flex">
-    <img src="./images/effect-light.png" style="width:200px;" />
-    <img src="./images/effect-dark.png" style="width:200px;" />
-</div>
-
 <br/>
 
 ### Installation
